@@ -1,0 +1,69 @@
+[ {
+  "id" : "940cc392-a126-75f1-7d11-389a4677bbb1",
+  "name" : "contact_title",
+  "label" : "contact_title",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Let's Connect"
+}, {
+  "id" : "d91717a2-2178-8e70-49a1-18098e181e66",
+  "name" : "contact_subtitle",
+  "label" : "contact_subtitle",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Welcome To My Personal Portofilio"
+}, {
+  "id" : "bdcff4a4-015e-8964-2adb-89cd6e772791",
+  "name" : "email_address",
+  "label" : "email_address",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "nm2609@fayoum.edu.eg"
+}, {
+  "id" : "e2f6ee63-282d-c93d-5c63-1b9af615a307",
+  "name" : "linkedin_link",
+  "label" : "linkedin_link",
+  "required" : false,
+  "locked" : false,
+  "supported_types" : [ "EXTERNAL", "FILE", "CONTENT", "BLOG", "CALL_TO_ACTION", "PAYMENT", "EMAIL_ADDRESS", "PHONE_NUMBER" ],
+  "type" : "url",
+  "display_width" : null,
+  "default" : {
+    "content_id" : null,
+    "href" : "https://www.linkedin.com/in/noramahmoudrafee/?skipRedirect=true",
+    "type" : "EXTERNAL"
+  }
+}, {
+  "id" : "d4891d53-7125-ad6c-d9ae-3f38074ea2b3",
+  "name" : "copyright_text",
+  "label" : "copyright_text",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "( © 2025 All Rights Reserved)."
+}, {
+  "id" : "35bbdb18-ea1d-5ec3-8175-707d03d7c287",
+  "name" : "face_url",
+  "label" : "Face_url",
+  "required" : false,
+  "locked" : false,
+  "supported_types" : [ "EXTERNAL", "FILE", "CONTENT", "BLOG", "CALL_TO_ACTION", "PAYMENT", "EMAIL_ADDRESS", "PHONE_NUMBER" ],
+  "type" : "url",
+  "display_width" : null,
+  "default" : {
+    "content_id" : null,
+    "href" : "https://www.facebook.com/",
+    "type" : "EXTERNAL"
+  }
+} ]

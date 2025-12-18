@@ -1,0 +1,79 @@
+[ {
+  "id" : "3c966bf4-9912-a908-3b8b-f65d30c513b9",
+  "name" : "profile_pic",
+  "label" : "profile_pic",
+  "required" : false,
+  "locked" : false,
+  "responsive" : true,
+  "resizable" : true,
+  "show_loading" : false,
+  "type" : "image",
+  "display_width" : null,
+  "default" : {
+    "size_type" : "auto",
+    "src" : "https://147413751.fs1.hubspotusercontent-eu1.net/hubfs/147413751/photo_5998937176768890586_x.jpg",
+    "alt" : "photo_5998937176768890586_x",
+    "loading" : "lazy",
+    "width" : 736,
+    "height" : 736,
+    "max_width" : 736,
+    "max_height" : 736
+  }
+}, {
+  "id" : "3a3b51ad-5469-0636-3001-c94abc7bda91",
+  "name" : "about_title",
+  "label" : "about_title",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "About Me"
+}, {
+  "id" : "3bb029d3-248f-6f16-4c24-463a4876feb7",
+  "name" : "bio_text",
+  "label" : "bio_text",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<blockquote data-path-to-node=\"12\">\n<p data-path-to-node=\"12,0\">I am a passionate <strong>Front-End Developer</strong> and a final-year <strong>Computer Science student</strong>. I specialize in building pixel-perfect, responsive web applications using modern technologies like <strong>React.js</strong>, <strong>Angular</strong>, and <strong>HubSpot CMS</strong>.</p>\n<p data-path-to-node=\"12,1\">With a strong foundation in problem-solving and UI/UX principles, I transform complex requirements into seamless digital experiences. I am dedicated to writing clean, maintainable code and always eager to learn the latest web trends.</p>\n</blockquote>"
+}, {
+  "id" : "0d0aabca-bb50-cc26-cd8c-08cd11665913",
+  "name" : "skills_list",
+  "label" : "skills_list",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : null,
+    "default" : null
+  },
+  "children" : [ {
+    "id" : "d97d05bc-d90f-6b1a-63fa-165983b653c8",
+    "name" : "skill_name",
+    "label" : "skill_name",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null
+  }, {
+    "id" : "b524a114-1e67-b065-0e8f-e66e410145fe",
+    "name" : "skill_percent",
+    "label" : "skill_percent",
+    "required" : false,
+    "locked" : false,
+    "display" : "text",
+    "step" : 1,
+    "type" : "number",
+    "display_width" : null
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ ]
+} ]

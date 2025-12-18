@@ -1,0 +1,52 @@
+[ {
+  "id" : "f03ccfea-f22b-ce26-3ac4-dfc5662c0be1",
+  "name" : "bg_image",
+  "label" : "bg_image",
+  "required" : false,
+  "locked" : false,
+  "responsive" : true,
+  "resizable" : true,
+  "show_loading" : false,
+  "type" : "image",
+  "display_width" : null,
+  "default" : {
+    "size_type" : "auto_custom_max",
+    "src" : "https://147413751.fs1.hubspotusercontent-eu1.net/hubfs/147413751/Gemini_Generated_Image_hhp3fthhp3fthhp3%20(1).png",
+    "alt" : "Gemini_Generated_Image_hhp3fthhp3fthhp3 (1)",
+    "loading" : "lazy",
+    "width" : 2816,
+    "height" : 1536,
+    "max_width" : 2000,
+    "max_height" : 1090.909090909091
+  }
+}, {
+  "id" : "a4536e8b-ee85-c945-bd85-deb749a624e6",
+  "name" : "hero_title",
+  "label" : "hero_title",
+  "required" : false,
+  "locked" : false,
+  "placeholder" : "Hello, I'm Nora Mahmoud",
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null
+}, {
+  "id" : "232ffa1f-7f88-911a-8aa3-a7639c80214f",
+  "name" : "hero_subtitle",
+  "label" : "hero_subtitle",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Front-end Developer & Tech Enthusiast"
+}, {
+  "id" : "631d3531-355c-7090-398a-04d3f05c1436",
+  "name" : "button_text",
+  "label" : "button_text",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "View My Work"
+} ]

@@ -1,0 +1,48 @@
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<section class="pro-about-section" id="about-me">
+  <div class="container">
+    <div class="pro-content-wrapper">
+      
+      <div class="bio-column">
+        <div class="profile-card-effect">
+          <div class="profile-frame">
+            {% if module.profile_pic.src %}
+              <img src="{{ module.profile_pic.src }}" alt="Profile Picture" loading="lazy">
+            {% endif %}
+          </div>
+        </div>
+        
+        <div class="bio-text-group">
+          <h2 class="main-heading">{{ module.about_title }}</h2>
+          <div class="rich-text-content">
+            {{ module.bio_text }}
+          </div>
+          <div class="decoration-dots">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-column">
+        <h3 class="skills-title">Technical Expertise</h3>
+        
+        <div class="skills-list">
+          {% for skill in module.skills_list %}
+          <div class="skill-card">
+            <div class="skill-header">
+              <span class="skill-label">{{ skill.skill_name }}</span>
+              <span class="skill-percentage-text">{{ skill.skill_percent }}%</span>
+            </div>
+            
+            <div class="progress-track">
+              <div class="progress-fill" data-width="{{ skill.skill_percent }}%"></div>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>

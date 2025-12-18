@@ -1,0 +1,32 @@
+<section id="my-work" class="projects-section">
+  <div class="container">
+    <h2 class="section-title">My Recent Work</h2>
+    
+    <div class="projects-grid">
+      
+      {# بداية اللوب: بيلف على كل عنصر جوه الجروب #}
+      {% for item in module.project_list %}
+        <div class="project-card">
+          
+          <div class="card-image-wrapper">
+            {% if item.proj_img.src %}
+              <img src="{{ item.proj_img.src }}" alt="{{ item.proj_title }}" loading="lazy">
+            {% endif %}
+            
+            <div class="overlay">
+              <a href="{{ item.proj_link.href }}" class="view-btn" target="_blank">View Project</a>
+            </div>
+          </div>
+          
+          <div class="card-body">
+            <h3>{{ item.proj_title }}</h3>
+            <div class="desc">{{ item.proj_desc }}</div>
+          </div>
+          
+        </div>
+      {% endfor %}
+      {# نهاية اللوب #}
+      
+    </div>
+  </div>
+</section>

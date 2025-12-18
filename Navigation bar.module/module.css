@@ -1,0 +1,131 @@
+/* استيراد الخط */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;800&display=swap');
+
+/* 1. إعدادات الهيدر (Dark Glass) */
+.site-header {
+  position: fixed;
+  top: 0; left: 0; width: 100%;
+  z-index: 9999;
+  /* لون كحلي غامق شفاف */
+  background: rgba(15, 23, 42, 0.85); 
+  backdrop-filter: blur(12px); /* تأثير الزجاج */
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* خط فاصل باهت جداً */
+  padding: 15px 0;
+  transition: all 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 2. اللوجو (أبيض مع نقطة زرقاء) */
+.text-logo {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #ffffff; /* أبيض */
+  text-decoration: none;
+  letter-spacing: -1px;
+}
+
+.dot {
+  color: #38bdf8; /* النقطة لونها سماوي */
+}
+
+/* 3. القائمة (Links) */
+.menu-list {
+  display: flex; gap: 35px; list-style: none; margin: 0; padding: 0;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #cbd5e1; /* رمادي فاتح */
+  font-weight: 500;
+  font-size: 1rem;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #38bdf8; /* لما تقفي عليه يبقى سماوي */
+  text-shadow: 0 0 10px rgba(56, 189, 248, 0.5); /* توهج */
+}
+
+/* 4. زرار الـ CV (ستايل نيون) */
+.nav-cta-btn {
+  padding: 10px 25px;
+  background: rgba(56, 189, 248, 0.1); /* خلفية زرقاء شفافة */
+  color: #38bdf8 !important;
+  border: 1px solid #38bdf8;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.nav-cta-btn:hover {
+  background: #38bdf8; /* يقلب أزرق كامل */
+  color: #0f172a !important; /* الكتابة تبقى كحلي */
+  box-shadow: 0 0 15px rgba(56, 189, 248, 0.6); /* توهج قوي */
+}
+
+/* 5. زرار الموبايل (Hamburger) */
+.header-actions { display: flex; align-items: center; gap: 20px; }
+
+.mobile-toggle {
+  display: none; flex-direction: column; gap: 6px; cursor: pointer;
+}
+
+.mobile-toggle span {
+  width: 28px; height: 3px;
+  background-color: #ffffff; /* الخطوط بيضاء */
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+/* 6. قائمة الموبايل (Dark Dropdown) */
+.mobile-menu {
+  position: absolute;
+  top: 100%; left: 0; width: 100%;
+  background: #0f172a; /* خلفية كحلي غامق */
+  padding: 20px 30px;
+  display: flex; flex-direction: column; gap: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  
+  opacity: 0; visibility: hidden;
+  transform: translateY(-20px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.mobile-menu.active {
+  opacity: 1; visibility: visible; transform: translateY(0);
+}
+
+.mobile-link {
+  text-decoration: none;
+  color: #cbd5e1; /* رمادي فاتح */
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.mobile-link:hover {
+  color: #38bdf8;
+  padding-left: 10px;
+}
+
+/* التجاوب */
+@media (max-width: 992px) {
+  .desktop-menu { display: none; }
+  .mobile-toggle { display: flex; }
+  .nav-cta-btn { display: none; } /* ممكن تشيلي السطر ده لو عايزة الزرار يظهر عالموبايل */
+}

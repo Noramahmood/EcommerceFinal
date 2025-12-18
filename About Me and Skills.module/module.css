@@ -1,0 +1,154 @@
+/* 1. إعدادات الخط والخلفية العامة */
+.pro-about-section {
+  padding: 100px 20px;
+  /* خلفية متدرجة هادية جداً بدل الأبيض الصريح */
+  background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); 
+  font-family: 'Poppins', sans-serif; /* استخدام الخط الجديد */
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pro-content-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 80px;
+  align-items: center; /* توسيط رأسي */
+}
+
+/* 2. تصميم العمود الأيسر (الصورة والنص) */
+.bio-column {
+  flex: 1;
+  min-width: 320px;
+}
+
+/* تأثير هالة حول الصورة */
+.profile-card-effect {
+  display: inline-block;
+  padding: 10px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  margin-bottom: 30px;
+}
+
+.profile-frame {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.profile-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.profile-card-effect:hover img {
+  transform: scale(1.1);
+}
+
+.main-heading {
+  font-size: 3.5rem; /* تكبير العنوان */
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  line-height: 1.1;
+  background: -webkit-linear-gradient(45deg, #333, #666);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; /* تأثير تدرج على الكلام نفسه */
+}
+
+.rich-text-content {
+  font-size: 1.1rem;
+  line-height: 1.9; /* مسافات أوسع للقراءة */
+  color: #555;
+  font-weight: 400;
+}
+
+/* 3. تصميم عمود المهارات (Skills) */
+.skills-column {
+  flex: 1;
+  min-width: 320px;
+  background: white;
+  padding: 50px;
+  border-radius: 25px;
+  /* ظل ناعم للكارت يخليه يبرز */
+  box-shadow: 0 20px 50px rgba(0,0,0,0.05);
+  border: 1px solid rgba(0,0,0,0.03);
+}
+
+.skills-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 40px;
+  position: relative;
+  display: inline-block;
+}
+
+/* خط صغير تحت عنوان المهارات */
+.skills-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  width: 40px;
+  height: 3px;
+  background: #ff6b6b;
+  border-radius: 2px;
+}
+
+.skill-card {
+  margin-bottom: 30px;
+}
+
+.skill-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #444;
+}
+
+.progress-track {
+  width: 100%;
+  height: 10px; /* شريط أرفع وأشيك */
+  background-color: #f1f3f5;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* ألوان الشريط المتدرجة (أزرق في موف في وردي) */
+.progress-fill {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
+  border-radius: 20px;
+  position: relative;
+  transition: width 1.5s cubic-bezier(0.65, 0, 0.35, 1);
+  box-shadow: 0 3px 10px rgba(79, 172, 254, 0.4); /* توهج خفيف للشريط */
+}
+
+/* للموبايل */
+@media (max-width: 768px) {
+  .pro-content-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+  .skills-column {
+    padding: 30px;
+  }
+  .main-heading {
+    font-size: 2.5rem;
+  }
+  .skills-title::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}

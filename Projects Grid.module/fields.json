@@ -1,0 +1,75 @@
+[ {
+  "id" : "72d8cca5-a299-8b91-1d9e-26c8a86e15dd",
+  "name" : "project_list",
+  "label" : "project_list",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : null,
+    "default" : null
+  },
+  "children" : [ {
+    "id" : "1acdc50c-924e-bdd3-896c-307327b23a44",
+    "name" : "proj_img",
+    "label" : "proj_img",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto_custom_max",
+      "src" : "https://147413751.fs1.hubspotusercontent-eu1.net/hubfs/147413751/niclas-illg-FJ5e_2f96h4-unsplash.jpg",
+      "alt" : "niclas-illg-FJ5e_2f96h4-unsplash",
+      "loading" : "lazy",
+      "width" : 3456,
+      "height" : 5184,
+      "max_width" : 1333.3333333333333,
+      "max_height" : 2000
+    }
+  }, {
+    "id" : "6903f514-f4cd-e3b5-c433-9347b0822c6c",
+    "name" : "proj_title",
+    "label" : "proj_title",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Ecommerce Project"
+  }, {
+    "id" : "18ce27eb-2185-dfd8-08c3-eebf5229056f",
+    "name" : "proj_desc",
+    "label" : "proj_desc",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Ecommerce fullstack project"
+  }, {
+    "id" : "7c516d49-e376-2687-c13f-99d8188674aa",
+    "name" : "proj_link",
+    "label" : "proj_link",
+    "required" : false,
+    "locked" : false,
+    "supported_types" : [ "EXTERNAL", "FILE", "CONTENT", "BLOG", "CALL_TO_ACTION", "PAYMENT", "EMAIL_ADDRESS", "PHONE_NUMBER" ],
+    "type" : "url",
+    "display_width" : null,
+    "default" : {
+      "content_id" : null,
+      "href" : "https://github.com/adrianhajdin/project_cryptoverse",
+      "type" : "EXTERNAL"
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ ]
+} ]

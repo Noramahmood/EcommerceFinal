@@ -1,0 +1,19 @@
+<div class="hero-wrapper" style="background-image: url('{{ module.bg_image.src }}');">
+  <div class="overlay"></div>
+  
+  <div class="hero-content">
+    <h1 class="main-title">{{ module.hero_title }}</h1>
+    
+    <div class="typing-container">
+      <span class="typing-text">{{ module.hero_subtitle }}</span>
+    </div>
+    
+    {% if module.button_text %}
+      <div class="cta-container">
+        <a href="{{ module.button_link.href }}" class="glass-button">
+          {{ module.button_text }}
+        </a>
+      </div>
+    {% endif %}
+  </div>
+</div>

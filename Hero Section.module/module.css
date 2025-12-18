@@ -1,0 +1,78 @@
+/* تنسيق الخلفية وتوسيط المحتوى */
+.hero-wrapper {
+  position: relative;
+  height: 100vh; /* ارتفاع كامل للشاشة */
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+/* طبقة سوداء شفافة خفيفة لزيادة وضوح النص */
+.overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.3); 
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  padding: 0 20px;
+}
+
+/* تنسيق العنوان الرئيسي */
+.main-title {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 4rem; /* خط كبير */
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  letter-spacing: -1px;
+}
+
+/* تنسيق النص المتحرك */
+.typing-container {
+  font-size: 1.8rem;
+  margin-bottom: 40px;
+  font-weight: 300;
+  min-height: 1.8rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* تنسيق الزر الزجاجي (Glassmorphism) */
+.glass-button {
+  display: inline-block;
+  padding: 15px 50px;
+  font-size: 1.2rem;
+  color: white;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.1); /* شفافية */
+  backdrop-filter: blur(10px); /* تغبيش الخلفية وراء الزر */
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.glass-button:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* تحسين العرض على الموبايل */
+@media (max-width: 768px) {
+  .main-title { font-size: 2.5rem; }
+  .typing-container { font-size: 1.2rem; }
+}
